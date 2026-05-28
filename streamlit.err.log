@@ -1,0 +1,61 @@
+2026-05-28 17:27:52.421 Uvicorn server started on 127.0.0.1:8501
+2026-05-28 17:30:29.129 Uncaught app execution
+Traceback (most recent call last):
+  File "D:\公众号文章生图\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py", line 129, in exec_func_with_error_handling
+    result = func()
+             ^^^^^^
+  File "D:\公众号文章生图\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 689, in code_to_exec
+    exec(code, module.__dict__)  # noqa: S102
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\公众号文章生图\app.py", line 289, in <module>
+    markdown = as_markdown(result)
+               ^^^^^^^^^^^^^^^^^^^
+  File "D:\公众号文章生图\app.py", line 182, in as_markdown
+    return "\n".join(lines)
+           ^^^^^^^^^^^^^^^^
+TypeError: sequence item 22: expected str instance, dict found
+2026-05-28 17:30:48.606 Uncaught app execution
+Traceback (most recent call last):
+  File "D:\公众号文章生图\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py", line 129, in exec_func_with_error_handling
+    result = func()
+             ^^^^^^
+  File "D:\公众号文章生图\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 689, in code_to_exec
+    exec(code, module.__dict__)  # noqa: S102
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\公众号文章生图\app.py", line 289, in <module>
+    markdown = as_markdown(result)
+               ^^^^^^^^^^^^^^^^^^^
+  File "D:\公众号文章生图\app.py", line 182, in as_markdown
+    return "\n".join(lines)
+           ^^^^^^^^^^^^^^^^
+TypeError: sequence item 22: expected str instance, dict found
+2026-05-28 17:30:56.824 Uncaught app execution
+Traceback (most recent call last):
+  File "D:\公众号文章生图\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py", line 129, in exec_func_with_error_handling
+    result = func()
+             ^^^^^^
+  File "D:\公众号文章生图\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 689, in code_to_exec
+    exec(code, module.__dict__)  # noqa: S102
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\公众号文章生图\app.py", line 289, in <module>
+    markdown = as_markdown(result)
+               ^^^^^^^^^^^^^^^^^^^
+  File "D:\公众号文章生图\app.py", line 182, in as_markdown
+    return "\n".join(lines)
+           ^^^^^^^^^^^^^^^^
+TypeError: sequence item 22: expected str instance, dict found
+2026-05-28 17:30:58.645 Uncaught app execution
+Traceback (most recent call last):
+  File "D:\公众号文章生图\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py", line 129, in exec_func_with_error_handling
+    result = func()
+             ^^^^^^
+  File "D:\公众号文章生图\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 689, in code_to_exec
+    exec(code, module.__dict__)  # noqa: S102
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\公众号文章生图\app.py", line 289, in <module>
+    markdown = as_markdown(result)
+               ^^^^^^^^^^^^^^^^^^^
+  File "D:\公众号文章生图\app.py", line 182, in as_markdown
+    return "\n".join(lines)
+           ^^^^^^^^^^^^^^^^
+TypeError: sequence item 22: expected str instance, dict found
